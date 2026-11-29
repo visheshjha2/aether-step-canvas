@@ -1,0 +1,4 @@
+- [ ] Keep the homepage sections and scroll animation as the sole page.
+- [ ] Remove standalone page routes and page files.
+- [ ] Remove clickable controls while preserving natural page scrolling.
+- [ ] Add and run a test for the homepage-only, non-clickable experience.

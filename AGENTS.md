@@ -1,0 +1,1 @@
+Keep the app entrypoint as a single homepage without routed standalone pages so the scroll-driven experience remains the only page.

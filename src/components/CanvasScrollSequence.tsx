@@ -175,14 +175,6 @@ const CanvasScrollSequence = () => {
                 <h2 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-display font-light tracking-tight mb-4 sm:mb-8">
                   Step Into Tomorrow
                 </h2>
-                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center pointer-events-auto">
-                  <a href="#services" className="btn-luxury text-xs sm:text-sm px-6 py-3 sm:px-8 sm:py-4">
-                    Explore Collection
-                  </a>
-                  <a href="#about" className="btn-luxury-outline text-xs sm:text-sm px-6 py-3 sm:px-8 sm:py-4">
-                    Our Story
-                  </a>
-                </div>
               </div>
             </TextOverlay>
           </>

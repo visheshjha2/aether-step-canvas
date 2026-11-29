@@ -5,12 +5,10 @@ import CanvasScrollSequence from '@/components/CanvasScrollSequence';
 import ScrollReveal from '@/components/ScrollReveal';
 import { motion } from 'framer-motion';
 import { ArrowRight, Palette, Cpu, Leaf, Wrench, MapPin, Mail, Phone, Send, CheckCircle } from 'lucide-react';
-import { useToast } from '@/hooks/use-toast';
 
 const Index = () => {
-  const { toast } = useToast();
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting] = useState(false);
+  const [isSubmitted] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -24,14 +22,6 @@ const Index = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-    setIsSubmitting(false);
-    setIsSubmitted(true);
-    toast({
-      title: 'Message Sent',
-      description: "We'll get back to you within 24 hours.",
-    });
   };
 
   const services = [
@@ -344,7 +334,7 @@ const Index = () => {
 
                     <motion.button
                       type="submit"
-                      disabled={isSubmitting}
+                      disabled
                       className="btn-luxury w-full flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed text-xs sm:text-sm"
                       whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
                       whileTap={{ scale: isSubmitting ? 1 : 0.98 }}
@@ -416,14 +406,6 @@ const Index = () => {
               Be among the first to experience the next generation of footwear.
               Exclusive access awaits.
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-              <a href="#contact" className="btn-luxury text-xs sm:text-sm">
-                Get in Touch
-              </a>
-              <a href="#about" className="btn-luxury-outline text-xs sm:text-sm">
-                Learn More
-              </a>
-            </div>
           </ScrollReveal>
         </div>
       </section>
