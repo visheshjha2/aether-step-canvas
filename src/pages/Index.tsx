@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 import CanvasScrollSequence from '@/components/CanvasScrollSequence';
 import ScrollReveal from '@/components/ScrollReveal';
 import { motion } from 'framer-motion';
-import { ArrowRight, Palette, Cpu, Leaf, Wrench, MapPin, Mail, Phone, Send, CheckCircle } from 'lucide-react';
+import { Palette, Cpu, Leaf, Wrench, MapPin, Mail, Phone, Send, CheckCircle } from 'lucide-react';
 
 const Index = () => {
   const [isSubmitting] = useState(false);
@@ -275,6 +275,7 @@ const Index = () => {
                         <label htmlFor="name" className="text-label block mb-2">Name</label>
                         <input
                           type="text"
+                          disabled
                           id="name"
                           name="name"
                           value={formData.name}
@@ -288,6 +289,7 @@ const Index = () => {
                         <label htmlFor="email" className="text-label block mb-2">Email</label>
                         <input
                           type="email"
+                          disabled
                           id="email"
                           name="email"
                           value={formData.email}
@@ -302,6 +304,7 @@ const Index = () => {
                     <div>
                       <label htmlFor="subject" className="text-label block mb-2">Subject</label>
                       <select
+                        disabled
                         id="subject"
                         name="subject"
                         value={formData.subject}
@@ -321,6 +324,7 @@ const Index = () => {
                     <div>
                       <label htmlFor="message" className="text-label block mb-2">Message</label>
                       <textarea
+                        disabled
                         id="message"
                         name="message"
                         value={formData.message}
