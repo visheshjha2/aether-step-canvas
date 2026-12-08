@@ -13,16 +13,11 @@ vi.mock('@/components/ScrollReveal', () => ({
 afterEach(cleanup);
 
 describe('homepage-only experience', () => {
-  it('keeps the scroll animation and page sections without clickable controls', () => {
+  it('shows only the scroll animation without unrelated sections or controls', () => {
     const { container } = render(<App />);
 
     expect(screen.getByTestId('scroll-animation')).toBeInTheDocument();
-    expect(container.querySelector('#about')).toBeInTheDocument();
-    expect(container.querySelector('#services')).toBeInTheDocument();
-    expect(container.querySelector('#contact')).toBeInTheDocument();
-    expect(container.querySelectorAll('button:not(:disabled), a')).toHaveLength(0);
-    expect(container.querySelectorAll('button')).toHaveLength(1);
-    expect(container.querySelector('button')).toBeDisabled();
-    expect(container.querySelectorAll('input:not(:disabled), select:not(:disabled), textarea:not(:disabled)')).toHaveLength(0);
+    expect(container.querySelectorAll('#about, #services, #contact')).toHaveLength(0);
+    expect(container.querySelectorAll('header, footer, nav, a, button, form, input, select, textarea')).toHaveLength(0);
   });
 });

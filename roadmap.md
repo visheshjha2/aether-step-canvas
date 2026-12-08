@@ -1,4 +1,4 @@
-- [x] Keep the homepage sections and scroll animation as the sole page.
+- [x] Keep only the full-screen shoe scroll animation on the homepage.
 - [x] Remove standalone page routes and page files.
-- [x] Remove clickable controls while preserving natural page scrolling.
-- [x] Add and run a test for the homepage-only, non-clickable experience.
+- [x] Remove story, About, Services, Contact, navigation, and footer content.
+- [x] Preserve natural scrolling for the shoe animation and verify no unrelated controls remain.
